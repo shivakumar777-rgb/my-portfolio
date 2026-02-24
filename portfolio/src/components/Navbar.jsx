@@ -1,7 +1,7 @@
 function Navbar() {
   return (
     <nav className="navbar">
-      <h1 className="logo">GUNTI SIVA KUMAR</h1>
+      <h2 className="logo">GUNTI SIVA KUMAR</h2>
 
       <ul>
         <li><a href="#about">About</a></li>

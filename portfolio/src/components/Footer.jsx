@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <footer className="footer">
-      <p>© 2026 Siva Kumar | Full Stack Developer</p>
+      © 2026 GUNTI SIVA KUMAR | Full Stack Developer
     </footer>
   );
 }

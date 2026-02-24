@@ -3,9 +3,12 @@ function About() {
     <section id="about" className="section">
       <h2>About Me</h2>
       <p>
-        I am a Java Full Stack Developer with hands-on experience 
-        building scalable web applications using Spring Boot, 
-        REST APIs, MySQL and React.
+       I am continuously learning and improving my problem-solving skills,
+        exploring modern development tools, and building practical projects
+        that strengthen my understanding of software architecture and system
+        design. My goal is to contribute to innovative teams where I can apply
+        my technical skills, grow professionally, and create impactful digital
+        solutions.
       </p>
       <p>
         I completed a full-stack internship where I developed 
